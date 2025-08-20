@@ -1,0 +1,1 @@
+export const BACKEND_URL="https://rbioxxmmaa.execute-api.ap-south-1.amazonaws.com/prod";
