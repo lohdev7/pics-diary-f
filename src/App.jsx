@@ -22,7 +22,7 @@ function App() {
       <Route path="/signin" element={<Signin></Signin>}/>
       <Route path="/dashboard" element={<Dashboard></Dashboard>}></Route>
       <Route path="/savedpics" element={<SavedPics></SavedPics>}></Route>
-      <Route path="/pic-page/:s3Key" element={<PicPage></PicPage>}></Route>
+      <Route path="/pic-page/:title" element={<PicPage></PicPage>}></Route>
       <Route path="/generate-caption" element={<GenerateCaption></GenerateCaption>}></Route>
       <Route path="/update/:title" element={<UpdatePic></UpdatePic>}></Route>
       

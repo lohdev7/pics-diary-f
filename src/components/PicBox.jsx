@@ -18,7 +18,7 @@ export const PicBox = ({ title, s3Key }) => {
         );
 
         // assuming your backend returns { url: "https://..." }
-        setImageUrl(response.data.url);
+        setImageUrl(response.data.viewUrl);
       } catch (error) {
         console.error(
           "Error hitting view-url photo for pic page:",

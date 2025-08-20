@@ -46,7 +46,7 @@ export const UpdatePic = () => {
       <div className="flex flex-col md:flex-row gap-8 p-6">
         {/* Left side: image (no delete button here) */}
         <div className="flex flex-col items-center gap-4 w-2/5">
-          <PicBox title={pic.title} Key={pic.s3Key} />
+          <PicBox title={pic.title} s3Key={pic.s3Key} />
         </div>
 
         {/* Right side: editable text + update button (inside TextBoxNew) */}
