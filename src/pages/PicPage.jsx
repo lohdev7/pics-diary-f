@@ -57,11 +57,12 @@ export const PicPage = () => {
   const handleDelete = async (id) => {
     try {
       const token = localStorage.getItem("token");
-      await axios.delete(`${BACKEND_URL}/api/pics/${id}`, {
+      await axios.delete(`${BACKEND_URL}/api/delete/${id}`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       alert("Deleted successfully!");
-      navigate("/saved-pics"); // go back after delete
+      navigate("/savedpics", { state: { username: pic.userId } });
+
     } catch (err) {
       console.error("Delete error:", err.response?.data || err.message);
       alert("Delete failed");
